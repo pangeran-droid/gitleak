@@ -10,6 +10,36 @@ This repository contains three small python/bash scripts used for the Git resear
 
 You can use this tool to find websites with their .git repository available to the public
 
+### Run tools from the repository root
+
+Use `gitleak.sh` to launch a tool without changing into its directory:
+
+```bash
+$ ./gitleak.sh -h
+          _ __  __           __  
+   ____ _(_) /_/ /__  ____ _/ /__
+  / __ `/ / __/ / _ \/ __ `/ //_/
+ / /_/ / / /_/ /  __/ /_/ / ,<   
+ \__, /_/\__/_/\___/\__,_/_/|_|  
+/____/                           
+  [ Git Exposure Toolkit ]
+
+Usage:
+  ./gitleak.sh finder [gitfinder arguments]
+  ./gitleak.sh dumper [gitdumper arguments]
+  ./gitleak.sh extractor [extractor arguments]
+
+Examples:
+  ./gitleak.sh finder -i targets.txt -o found.txt
+  ./gitleak.sh dumper http://example.test/.git/ ./download
+  ./gitleak.sh extractor ./download ./recovered
+
+Run a tool with -h to see its available options.
+```
+
+The arguments are passed to the selected tool as-is. Run `./gitleak.sh` for
+usage, or add `-h` after a tool name for that tool's help.
+
 ### Usage
 
 This python script identifies websites with publicly accessible ```.git``` repositories.
